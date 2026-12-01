@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazing — Кафе</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">Amazing</a>
+    <nav class="site-nav">
+      <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+      <a href="about.html" data-i18n="nav_about">Про нас</a>
+      <a href="services.html" data-i18n="nav_services">Меню</a>
+      <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+      <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+    </nav>
+    <div class="lang-switch">
+      <button data-lang="uk" class="active">UA</button>
+      <button data-lang="ru">RU</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 data-i18n="hero_title">Кафе Amazing у Полонному</h1>
+        <p data-i18n="hero_subtitle">Простір для відпочинку за чашкою кави та напоїв. Працюємо щодня з 09:00 до 22:00.</p>
+        <a href="services.html" class="btn" data-i18n="hero_cta">Переглянути меню</a>
+      </div>
+      <figure>
+        <img src="images/photo-01.jpg" alt="Кафе Amazing" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="features">
+      <div class="feature-col">
+        <h2 data-i18n="feat_1_title">Графік роботи</h2>
+        <p data-i18n="feat_1_desc">Щодня з 09:00 до 22:00, без вихідних.</p>
+      </div>
+      <div class="feature-col">
+        <h2 data-i18n="feat_2_title">Оцінка</h2>
+        <p data-i18n="feat_2_desc">Рейтинг 4.6 на основі 44 відгуків на Google Maps.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer_address">вулиця Лесі Українки, 113, Полонне</p>
+    <p>© Amazing, 2026</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
